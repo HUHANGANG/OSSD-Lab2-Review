@@ -75,4 +75,18 @@ public class L2022130026_1_Test {
     public void testIntMinValue() {
         assertEquals("-2147483648", solution.fractionToDecimal(Integer.MIN_VALUE, 1));
     }
+
+    // 测试 int 最小值除以 -1 的边界情况
+    @Test
+    public void testIntMinValueDividedByNegativeOne() {
+        assertEquals("2147483648",
+            solution.fractionToDecimal(Integer.MIN_VALUE, -1));
+    }
+
+    // 测试较长循环节的小数
+    @Test
+    public void testLongRepeatingDecimal() {
+        assertEquals("0.(142857)",
+            solution.fractionToDecimal(1, 7));
+    }
 }
